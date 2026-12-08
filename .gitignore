@@ -1,0 +1,29 @@
+# Dados de execução: banco, credenciais, contas, logs e mídia gerada.
+/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Configurações e credenciais pessoais.
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+/.claude/
+/.codex/
+/.aws/
+
+# Dependências, backups e arquivos do sistema/editor.
+node_modules/
+coverage/
+*.bak
+*.bak-*
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/
